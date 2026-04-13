@@ -1,0 +1,13 @@
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+hobby = input("What is your favorite hobby? ")
+
+# Categorizing age
+if age < 13:
+    category = "a bright young star"
+elif age < 20:
+    category = "a motivated teen"
+else:
+    category = "an inspiring adult"
+
+print(f"\nHello {name}! Being {age} years old makes you {category}. It's awesome that you enjoy {hobby}—keep it up!")

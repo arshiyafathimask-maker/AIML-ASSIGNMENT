@@ -1,0 +1,22 @@
+How Netflix Uses KNN
+Imagine every movie is a point on a giant map. Movies that are similar (same genre, same actors, same director) are placed close together.
+
+The Logic: If you watch a movie like Spider-Man, Netflix looks at the "K" (number) of movies closest to it on that map—perhaps Iron Man or The Avengers.
+
+The Recommendation: Since those movies are the "nearest neighbors" to what you just watched, the algorithm assumes you will like them too.
+
+Small Similarity Example (The Math)
+Let's use a simple coordinate system where we rate movies on two scales (1 to 10): Action and Romance.
+
+Movie Name                      |            Action Score           |          Romance Score
+Movie A  (Action)                                 9                                            1
+Movie B (Romance)                              1                                            9
+New Movie (User Choice)                    8                                            2
+
+The Goal: Is the "New Movie" more like Movie A or Movie B?
+The "Distance" Calculation:To find the neighbor, we use
+ the Euclidean Distance formula:$$d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$
+Distance to Movie A: $\sqrt{(8-9)^2 + (2-1)^2} = \sqrt{1+1} = \mathbf{1.41}$
+Distance to Movie B: $\sqrt{(8-1)^2 + (2-9)^2} = \sqrt{49+49} = \mathbf{9.89}$
+
+Result: Since 1.41 is much smaller than 9.89, the "New Movie" is a "Neighbor" to Movie A. Netflix would recommend more Action movies to this user!

@@ -1,0 +1,26 @@
+1.College: Student "At-Risk" Predictor
+The Problem: Identifying students who might fail a course before the final exam so they can get extra help.
+
+Input: Attendance records, mid-term grades, and hours spent on the online library portal.
+
+Output: A "Risk Score" (0–100%) indicating the likelihood of the student needing a tutor.
+
+ML Logic: Classification (Grouping students into "Safe" or "At-Risk").
+
+2. Healthcare: Skin Lesion Analyzer
+The Problem: Helping people determine if a mole or skin rash needs urgent medical attention from a dermatologist.
+
+Input: A high-resolution photo of the skin area taken via a smartphone.
+
+Output: A category label (e.g., "Benign/Harmless" or "Seek Medical Advice").
+
+ML Logic: Computer Vision (Using Image Recognition to detect patterns in skin cells).
+
+3. Shopping: "Style Match" Personal Stylist
+The Problem: Users often find clothes they like but don't know what to pair them with to create a full outfit.
+
+Input: An item currently in the user's digital cart (e.g., "Blue Denim Jacket").
+
+Output: Three recommended items (e.g., "White T-shirt," "Black Chinos," "Tan Boots") that match the style.
+
+ML Logic: Recommendation Engine (Analyzing what other stylish users bought together).

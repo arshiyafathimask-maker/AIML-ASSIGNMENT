@@ -1,0 +1,9 @@
+Topic: Movie Success Predictor
+
+Problem: Helping production houses decide if a movie script will be a hit or a flop based on its budget, genre, and lead actors.
+
+Dataset: IMDb Movie Dataset (available on Kaggle).
+
+Algorithm: Random Forest Classifier (it’s great for handling multiple factors like "Genre" and "Budget" at once).
+
+Expected Output: A prediction (Hit, Average, or Flop) with at least 80% accuracy.

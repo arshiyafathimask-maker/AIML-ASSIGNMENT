@@ -1,0 +1,17 @@
+import numpy as np
+import time
+
+# Create 1 million numbers
+size = 1_000_000
+p_list = list(range(size))
+n_arr = np.array(p_list)
+
+# Python List Addition
+start = time.time()
+p_result = [x + 10 for x in p_list]
+print(f"Python List Time: {time.time() - start:.4f}s")
+
+# NumPy Array Addition
+start = time.time()
+n_result = n_arr + 10
+print(f"NumPy Array Time: {time.time() - start:.4f}s")

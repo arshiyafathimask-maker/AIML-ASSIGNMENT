@@ -1,0 +1,7 @@
+The difference between a "weak" and "strong" prompt is Context and Constraint.
+
+Task             |             Weak Prompt                  |              Strong Prompt
+
+Resume                 Write a resume for me.                   Draft a resume for an ECE student focusing on Embedded Systems and Python internships."""
+Business                Give me a business idea.                Suggest a hyperlocal delivery business idea for a college campus with a focus on student safety."""
+Study Plan             How should I study?                      Create a 2-week intensive study plan for a Computer Vision exam, focusing on Image Filtering and CNNs."""

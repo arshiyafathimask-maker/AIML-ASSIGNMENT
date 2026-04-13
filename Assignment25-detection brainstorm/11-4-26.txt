@@ -1,0 +1,23 @@
+5 Uses of Detection:
+
+Attendance Systems: Recognizing faces as students enter a classroom.
+
+Self-Driving Cars: Identifying pedestrians and traffic signs.
+
+Agriculture: Detecting ripe vs. unripe fruit on trees.
+
+Health: Identifying anomalies in X-rays or MRI scans.
+
+Security: Detecting "abandoned luggage" in public airports.
+
+Design Solution: "Smart Traffic Monitor"
+
+Problem: Determining traffic light timing based on real-time congestion.
+
+Solution: Use a camera at the intersection with an Object Detection model (like YOLO).
+
+Input: Live video feed from the intersection.
+
+Logic: Count the number of "Car" and "Truck" boxes in the frame.
+
+Output: If the count > 15, increase the Green light duration by 20 seconds.

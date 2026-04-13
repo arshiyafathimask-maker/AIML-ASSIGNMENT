@@ -1,0 +1,19 @@
+from sklearn.cluster import KMeans
+import pandas as pd
+
+df = pd.read_csv('mall_customers.csv')
+X = df[['Annual Income', 'Spending Score']]
+
+model = KMeans(n_clusters=3, random_state=42)
+df['Group'] = model.fit_predict(X)
+
+print(df.groupby('Group').mean())
+
+
+The Customer Groups (Typical Results):
+
+The Budget Conscious: High income but low spending (they save their money).
+
+The Big Spenders: High income and high spending (your "VIP" customers).
+
+The Average Joes: Mid-range income and mid-range spending.

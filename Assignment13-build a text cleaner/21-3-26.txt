@@ -1,0 +1,12 @@
+import string
+
+text = "Hello!!! I'm learning ML... and it is AWESOME! 😊"
+# 1. Lowercase & 2. Remove Punctuation
+clean_text = "".join([char.lower() for char in text if char not in string.punctuation])
+
+# 3. Simple Stopword removal (manual list for simplicity)
+stopwords = ["and", "is", "it", "the"]
+final = " ".join([word for word in clean_text.split() if word not in stopwords])
+
+print(f"Original: {text}")
+print(f"Cleaned: {final}")

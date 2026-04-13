@@ -1,0 +1,25 @@
+The "Should I Play Outside?" Decision Tree:
+     A decision tree starts with a Root Node (the first question) and splits into Branches until it reaches a Leaf Node (the final decision).
+
+1. Root Question: Is it raining?
+
+If Yes: 🛑 Stay Inside (Final Decision)
+
+If No: Go to the next question.
+
+2. Second Question: Is it too hot (Above 35°C)?
+
+If Yes: 🛑 Stay Inside (Final Decision)
+If No: Go to the next question.
+
+2. Second Question: Is it too hot (Above 35°C)?
+
+If Yes: 🛑 Stay Inside (Final Decision)
+
+If No: Go to the final question.
+
+3. Third Question: Do I have homework?
+
+If Yes: 🛑 Stay Inside (Final Decision)
+
+If No: ✅ Go Play Outside! (Final Decision)

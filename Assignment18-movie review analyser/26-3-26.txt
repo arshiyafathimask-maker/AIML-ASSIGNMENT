@@ -1,0 +1,7 @@
+from textblob import TextBlob
+
+reviews = ["Amazing movie!", "Waste of time.", "Loved the acting.", "Terrible plot.", "Average film."]
+for r in reviews:
+    score = TextBlob(r).sentiment.polarity
+    sentiment = "Positive" if score > 0 else "Negative" if score < 0 else "Neutral"
+    print(f"Review: {r} -> {sentiment}")

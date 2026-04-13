@@ -1,0 +1,16 @@
+students = [
+    {"name": "Alice", "score": 85}, {"name": "Bob", "score": 92},
+    {"name": "Charlie", "score": 78}, {"name": "David", "score": 65},
+    {"name": "Eve", "score": 95}
+]
+
+total = sum(s["score"] for s in students)
+avg = total / len(students)
+topper = max(students, key=lambda x: x["score"])
+
+print(f"Class Average: {avg}")
+print(f"Topper: {topper['name']} with {topper['score']}\n")
+
+for s in students:
+    grade = "A" if s["score"] >= 90 else "B" if s["score"] >= 75 else "C"
+    print(f"{s['name']}: Score {s['score']}, Grade: {grade}")

@@ -1,0 +1,15 @@
+In Computer Vision, a computer doesn't "see" a picture; it sees a grid of numbers representing light intensity.
+
+import cv2
+
+img = cv2.imread('image.jpg') # Ensure you have an image file named image.jpg
+print(f"Shape: {img.shape}") # Height, Width, Channels
+print(f"First Pixel (BGR): {img[0, 0]}")
+
+The Explanation:
+
+Shape: (720, 1280, 3) means the image is 720 pixels high, 1280 wide, and has 3 color channels.
+
+Channels: Usually BGR (Blue, Green, Red). Each channel has values from 0 to 255.
+
+Pixels: The building blocks. A value of [0, 0, 255] would be pure red.

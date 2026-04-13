@@ -1,0 +1,14 @@
+import pandas as pd
+
+# Load the dataset (replace 'data.csv' with your file name)
+df = pd.read_csv('data.csv')
+
+print("--- Top 5 Rows ---")
+print(df.head())
+
+print("\n--- Missing Values ---")
+print(df.isnull().sum())
+
+# Assuming 'Score' or 'Price' is your numerical column
+max_col = df.select_dtypes(include=['number']).columns[0] 
+print(f"\nHighest value in {max_col}: {df[max_col].max()}")

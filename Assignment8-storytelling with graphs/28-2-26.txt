@@ -1,0 +1,19 @@
+import matplotlib.pyplot as plt
+
+# Data
+items = ['Apples', 'Bananas', 'Cherries', 'Dates']
+sales = [45, 30, 85, 20]
+ages = [22, 25, 22, 35, 45, 22, 35, 50, 25, 22, 45, 35]
+
+plt.figure(figsize=(12, 4))
+
+# 1. Bar Chart (Comparison)
+plt.subplot(131); plt.bar(items, sales, color='skyblue'); plt.title('Sales by Item')
+
+# 2. Pie Chart (Proportions)
+plt.subplot(132); plt.pie(sales, labels=items, autopct='%1.1f%%'); plt.title('Market Share')
+
+# 3. Histogram (Distribution)
+plt.subplot(133); plt.hist(ages, bins=5, color='lightgreen'); plt.title('Customer Age Groups')
+
+plt.tight_layout(); plt.show()

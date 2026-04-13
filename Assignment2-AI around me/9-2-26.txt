@@ -1,0 +1,24 @@
+Since it's February 9th, 2026, AI is likely woven into almost every part of your day. Here is a simple breakdown of 10 applications you probably use, along with the "magic" (Machine Learning) behind them.
+
+AI Around Me
+
+1.  Face ID / Face Unlock
+    How ML works: It maps your facial features into a mathematical pattern and compares it to the stored "map" to see if it’s a match.
+2.  Streaming Recommendations (Netflix/YouTube)
+    How ML works: It analyzes what you’ve watched in the past to predict which videos you’ll likely enjoy next based on similar users' habits.
+3.  Google Maps / GPS
+    How ML works: It looks at historical traffic data and real-time sensor info from other phones to predict the fastest route and ETA.
+4.  Autocorrect & Predictive Text
+    How ML works: It uses "Natural Language Processing" to guess the next word you intend to type based on the context of your sentence.
+5.  Voice Assistants (Siri/Alexa)
+    How ML works: It converts your voice waves into text and uses ML to "understand" the intent of your command to give an answer.
+6.  E-commerce Suggetions (Amazon/Flipkart)
+    How ML works:Algorithms track your browsing and purchase history to suggest products that other people with similar tastes bought.
+7.  Email Spam Filters
+    How ML works: It scans incoming emails for "red flag" words or suspicious patterns that it learned from millions of previously reported spam messages.
+8.  Social Media Feeds (Instagram/TikTok)
+    How ML works: It measures how many seconds you look at a post to learn your interests and keep showing you content that keeps you scrolling.
+9.  Online Banking (Fraud Detection)
+    How ML works: It monitors your spending patterns and instantly flags a transaction if it happens in an unusual location or for an unusual amount.
+10. Smart Home Thermostats
+    How ML works:

@@ -1,0 +1,13 @@
+A Keyword Extractor is a great "mini-app" because it’s functional and easy to build using the Rake library.
+
+from rake_nltk import Rake
+import nltk
+
+# Download data if needed
+nltk.download('stopwords')
+nltk.download('punkt')
+
+r = Rake()
+text = "Machine Learning and Computer Vision are transforming the tech world."
+r.extract_keywords_from_text(text)
+print(f"Keywords: {r.get_ranked_phrases()[:3]}")

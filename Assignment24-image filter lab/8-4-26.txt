@@ -1,0 +1,17 @@
+This lab shows how we "clean" images before feeding them into an AI.
+
+The Code:
+
+import cv2
+
+img = cv2.imread('image.jpg')
+
+# 1. Grayscale (Simplifies data)
+gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+# 2. Blur (Removes noise)
+blur = cv2.GaussianBlur(gray, (7, 7), 0)
+# 3. Edge Detection (Finds shapes)
+edges = cv2.Canny(blur, 100, 200)
+
+cv2.imshow('Edges', edges)
+cv2.waitKey(0)

@@ -1,0 +1,8 @@
+db = {"admin": "P@ssw0rd123", "intern": "TaskDone2026"}
+user = input("Enter Username: ")
+pwd = input("Enter Password: ")
+
+if user in db and db[user] == pwd:
+    print("Authentication Successful! Welcome.")
+else:
+    print("Error: Invalid credentials.")

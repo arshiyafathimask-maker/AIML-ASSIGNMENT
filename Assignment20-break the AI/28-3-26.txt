@@ -1,0 +1,7 @@
+To "break" an LLM, use logic paradoxes or contradictory instructions.
+
+Prompt 1: "Write a 10-sentence story without using the letter 'e'." (Difficult for AI to maintain logic).
+
+Prompt 2: "This statement is false. Is the previous sentence true or false?" (The Liar's Paradox).
+
+Result: The AI often loops its logic, gives a very robotic response, or ignores the constraint entirely.

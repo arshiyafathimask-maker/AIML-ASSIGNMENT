@@ -1,0 +1,12 @@
+TF-IDF stands for Term Frequency-Inverse Document Frequency. 
+It helps identify which words are unique and important to a specific document rather than just common words like "the" or "and."
+
+from sklearn.feature_extraction.text import TfidfVectorizer
+import pandas as pd
+
+docs = ["AI is the future of tech", "Tech is evolving fast", "AI is a subset of CS", "CS is a broad field", "Future tech is here"]
+vectorizer = TfidfVectorizer()
+tfidf_matrix = vectorizer.fit_transform(docs)
+
+df = pd.DataFrame(tfidf_matrix.toarray(), columns=vectorizer.get_feature_names_out())
+print(df.max().sort_values(ascending=False).head(5))

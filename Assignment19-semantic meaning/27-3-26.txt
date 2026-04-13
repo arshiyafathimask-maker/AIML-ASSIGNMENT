@@ -1,0 +1,9 @@
+Semantic similarity looks at how "close" the meanings of words are, even if the spelling is different.
+
+Word Pair                                              |                                Similarity Leve                     l|                                         Explanation
+
+King & Queen                                                                               High                                                            Both refer to royalty/monarchs; only gender differs. 
+Car & Truck                                                                                  High                                                            Both are vehicles used for transport.
+Coffee & Tea                                                                                 Medium                                                      Both are hot beverages, but different plants.
+Pen & Paper                                                                                  Low                                               "Related in use, but physically and functionally very different."
+Apple & Keyboard                                                                        Zero                                                               One is a fruit; the other is a tech peripheral.

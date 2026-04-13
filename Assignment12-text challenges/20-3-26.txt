@@ -1,0 +1,15 @@
+The "Messy" Examples (Slang, Emojis, Typos):
+
+"Omg! 😱 that movie was lit af!!" (Slang: lit, af; Emoji: 😱)
+
+"I m soooooo tired 😴" (Typo: soooooo; Emoji: 😴)
+
+"Wait, r u srs right now??" (Slang: r, u, srs)
+
+Preprocessing Needed:
+
+Emoji Cleaning: Convert 😱 to text like "scared" or just remove it.
+
+Slang Normalization: Change "srs" to "serious" so the computer understands.
+
+Noise Removal: Fix "soooooo" to "so" and remove extra punctuation like "??".
